@@ -12,6 +12,7 @@ spec:
       labels:
         app: llm-gateway
     spec:
+      automountServiceAccountToken: false
       containers:
         - name: gateway
           image: your-dockerhub-username/llm-gateway:latest # <-- update with your image
