@@ -18,6 +18,9 @@ spec:
           image: your-dockerhub-username/llm-gateway:latest # <-- update with your image
           ports:
             - containerPort: 3020
+          resources:
+            limits:
+              memory: "512Mi"
           env:
             - name: SERVER_PORT
               value: "3020"
