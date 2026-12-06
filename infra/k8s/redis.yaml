@@ -18,6 +18,9 @@ spec:
           image: redis:7
           ports:
             - containerPort: 6379
+          resources:
+            limits:
+              memory: "512Mi"
 ---
 apiVersion: v1
 kind: Service
