@@ -15,12 +15,18 @@ spec:
       automountServiceAccountToken: false
       containers:
         - name: gateway
-          image: your-dockerhub-username/llm-gateway:latest # <-- update with your image
+          image: your-dockerhub-username/llm-gateway:v1.0.0 # update with your registry and image name
           ports:
             - containerPort: 3020
           resources:
+            requests:
+              cpu: "100m"
+              memory: "128Mi"
+              ephemeral-storage: "100Mi"
             limits:
+              cpu: "500m"
               memory: "512Mi"
+              ephemeral-storage: "512Mi"
           env:
             - name: SERVER_PORT
               value: "3020"
