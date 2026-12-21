@@ -82,6 +82,7 @@ llm-api-gateway/
 
 1. **Start all services:**
    ```sh
+   cd infra/
    docker-compose up --build
    ```
 2. **Gateway API:**  
