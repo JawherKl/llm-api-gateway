@@ -2,7 +2,7 @@ version: "3.7"
 services:
   redis:
     image: redis:7-alpine
-    ports: ["6379:6379"]
+    ports: ["6380:6379"]
 
   gateway:
     build: ../gateway
@@ -10,6 +10,7 @@ services:
       - ../gateway/.env
     ports: ["3020:3020"]
     environment:
+      SERVER_PORT: "3020"
       REDIS_ADDR: "redis:6379"
     depends_on:
       - redis

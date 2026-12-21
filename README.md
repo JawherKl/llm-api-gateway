@@ -118,6 +118,12 @@ llm-api-gateway/
 
 ## 🧑‍💻 API Usage
 
+### Create Gateway API Key
+
+```bash
+printf '\nGATEWAY_API_KEY=%s\n' "$(openssl rand -hex 32)" >> gateway/.env
+```
+
 ### Request
 
 ```http
