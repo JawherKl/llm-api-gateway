@@ -32,11 +32,11 @@ docker run -p 3020:3020 --env-file ./gateway/.env gateway
 Or with Docker Compose (from project root):
 
 ```bash
-docker-compose up --build
+docker-compose -f infra/docker-compose.yml up --build
 ```
 Or
 ```bash
-docker-compose up -d
+docker-compose -f infra/docker-compose.yml up -d
 ```
 
 4. Test the API

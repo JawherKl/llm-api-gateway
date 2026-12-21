@@ -82,8 +82,7 @@ llm-api-gateway/
 
 1. **Start all services:**
    ```sh
-   cd infra/
-   docker-compose up --build
+   docker-compose -f infra/docker-compose.yml up --build
    ```
 2. **Gateway API:**  
    [http://localhost:3020/gateway/query](http://localhost:3020/gateway/query)
